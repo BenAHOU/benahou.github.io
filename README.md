@@ -83,13 +83,17 @@ France -->
 
 ## Preprints
 
+1. On uniqueness and non-uniqueness of weak solutions to the 2D Navier-Stokes equations with finite energy. arXiv: [2612.35154](https://arxiv.org/abs/2612.35154).
+1. Interior blow-up of smooth axisymmetric Euler flows in a cylinder. Joint with [Jeaheang Bang](https://sites.google.com/view/jeaheangbang) and Alexey Cheskidov. arXiv: [2612.15260](https://arxiv.org/abs/2612.15260).
+1. On finite-time blow-up of the 2D inviscid Boussinesq equations. Joint with [Xi Chen](https://sites.google.com/view/xi-chens-webpage/home) and [Haoling Xiang](https://sites.google.com/view/haolingxiang/home). Hexagon: [2611.00792](https://hexagonmath.org/2611.00792v1).
 1. Global existence of smooth solutions to the Navier-Stokes equations for initial data with infinite energy. Joint with Alexey Cheskidov. arXiv: [2610.18797](https://arxiv.org/abs/2610.18797).
-1. Form domination and tent space estimates for operators on the half-space. Joint with Pascal Auscher, Emiel Lorist and Andreas Rosén. arXiv: [2609.29712](https://arxiv.org/abs/2609.29712) <!-- HAL: [05733321](https://hal.science/hal-05733321). -->
+1. Form domination and tent space estimates for operators on the half-space. Joint with Pascal Auscher, [Emiel Lorist](https://www.emiellorist.nl/) and [Andreas Rosén](https://www.chalmers.se/en/persons/rosenan/?tab=0). arXiv: [2609.29712](https://arxiv.org/abs/2609.29712) <!-- HAL: [05733321](https://hal.science/hal-05733321). -->
 1. On non-uniqueness of mild solutions and stationary singular solutions to the Navier-Stokes equations. Joint with Alexey Cheskidov. arXiv: [2603.03666](https://arxiv.org/abs/2603.03666).
 1. On well-posedness for non-autonomous parabolic Cauchy problems with rough initial data. arXiv: [2505.09387](https://arxiv.org/abs/2505.09387).
 
 ## Conference Talks
 
+1. 10th Workshop on Mathematical Fluid Dynamics. 25 Dec 2026. Westlake University, Hangzhou, China.
 1. Workshop on Energy Cascade, Convex Integration, and Ill-posedness. 06 Dec 2026. Fudan University, Shanghai, China.
 1. Workshop on Free Boundary Problems. 03 Nov 2026. CRM, Barcelona, Spain.
 1. Conference on Mathematical Fluid Dynamics. 22 July 2026. Westlake University and Feishu Institute, Hangzhou - Shanghai, China.
@@ -172,4 +176,4 @@ China-Paris Mafia: Zhe CHEN, [Zuodong WANG](https://wangzuodong1997.github.io/),
 
 ##
 
-Last updated: 08 December 2026.
+Last updated: 26 December 2026.
